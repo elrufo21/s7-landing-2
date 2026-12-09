@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Vercel
+.vercel
+
+# Env & logs
+.env
+.env.local
+.env.*.local
+*.log
